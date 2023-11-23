@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "H:\\DDD\\DDD Software\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj": {}
+    "C:\\Users\\Calum\\Documents\\GitHub\\Individual-Software-Project-Portfolio-DDD\\DDD Assignment\\Individual-Software-Project-Portfolio-DDD\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj": {}
   },
   "projects": {
-    "H:\\DDD\\DDD Software\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj": {
+    "C:\\Users\\Calum\\Documents\\GitHub\\Individual-Software-Project-Portfolio-DDD\\DDD Assignment\\Individual-Software-Project-Portfolio-DDD\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "H:\\DDD\\DDD Software\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+        "projectUniqueName": "C:\\Users\\Calum\\Documents\\GitHub\\Individual-Software-Project-Portfolio-DDD\\DDD Assignment\\Individual-Software-Project-Portfolio-DDD\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
         "projectName": "ConsoleApp1",
-        "projectPath": "H:\\DDD\\DDD Software\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+        "projectPath": "C:\\Users\\Calum\\Documents\\GitHub\\Individual-Software-Project-Portfolio-DDD\\DDD Assignment\\Individual-Software-Project-Portfolio-DDD\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
         "packagesPath": "C:\\Users\\Calum\\.nuget\\packages\\",
-        "outputPath": "H:\\DDD\\DDD Software\\ConsoleApp1\\ConsoleApp1\\obj\\",
+        "outputPath": "C:\\Users\\Calum\\Documents\\GitHub\\Individual-Software-Project-Portfolio-DDD\\DDD Assignment\\Individual-Software-Project-Portfolio-DDD\\ConsoleApp1\\ConsoleApp1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Calum\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -6,16 +6,36 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp1
 {
-    internal class Student : Person
+    public class Student : Person
     {
         public int Id { get; set; }
+        public static int nextID = 1;
         public string Status { get; set; }
         public string Password { get; set; }
-        public Student(int pID, string pName, string pStatus, string pPassword) : base(pName)
+        private List<Person> _meetings;
+        public Student(int pID, string pName/*, string pStatus, string pPassword*/) : base(pName)
         {
             Id = pID;
-            Status = pStatus;
-            Password = pPassword;
+            this.Id = nextID;
+            nextID++;
+            //Status = pStatus;
+            //Password = pPassword;
+            _meetings = new List<Person>();
+        }
+        
+        public void BookMeeting(Person pPersonalSupervisor)
+        {
+            _meetings.Add(pPersonalSupervisor);
+            Console.WriteLine($"You have booked a meeting to speak with your Personal Supervisor {pPersonalSupervisor.Name}.");
+        }
+        public void DisplayBookedMeetings()
+        {
+            foreach (PersonalSupervisor pPersonalSupervisor in _meetings)
+            {
+                Console.WriteLine($"You have a meeting booked with {pPersonalSupervisor.Name}");
+
+            }
+
         }
 
 

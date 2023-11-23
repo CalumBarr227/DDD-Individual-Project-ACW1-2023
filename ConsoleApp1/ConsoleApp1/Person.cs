@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp1
 {
-    internal class Person
+    public class Person
     {
         public string Name { get; set; }
         public Person(string pName)
