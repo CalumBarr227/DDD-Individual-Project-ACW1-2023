@@ -8,19 +8,24 @@
     "net6.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Calum\\.nuget\\packages\\": {}
+    "C:\\Users\\668870\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Calum\\Documents\\GitHub\\Individual-Software-Project-Portfolio-DDD\\DDD Assignment\\Individual-Software-Project-Portfolio-DDD\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+      "projectUniqueName": "G:\\Year 2\\Design, Develop, Deploy\\Assignment\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
       "projectName": "ConsoleApp1",
-      "projectPath": "C:\\Users\\Calum\\Documents\\GitHub\\Individual-Software-Project-Portfolio-DDD\\DDD Assignment\\Individual-Software-Project-Portfolio-DDD\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
-      "packagesPath": "C:\\Users\\Calum\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Calum\\Documents\\GitHub\\Individual-Software-Project-Portfolio-DDD\\DDD Assignment\\Individual-Software-Project-Portfolio-DDD\\ConsoleApp1\\ConsoleApp1\\obj\\",
+      "projectPath": "G:\\Year 2\\Design, Develop, Deploy\\Assignment\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1.csproj",
+      "packagesPath": "C:\\Users\\668870\\.nuget\\packages\\",
+      "outputPath": "G:\\Year 2\\Design, Develop, Deploy\\Assignment\\ConsoleApp1\\ConsoleApp1\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\Calum\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\668870\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -61,7 +66,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.403\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.404\\RuntimeIdentifierGraph.json"
       }
     }
   }

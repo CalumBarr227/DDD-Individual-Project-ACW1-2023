@@ -17,7 +17,7 @@ namespace ConsoleApp1
         public void BookMeeting(Person pStudent)
         {
             _meetings.Add(pStudent);
-            Console.WriteLine($"You have booked a meeting to speak with your Personal Supervisor {pStudent.Name}.");
+            Console.WriteLine($"You have booked a meeting to speak with your student {pStudent.Name}.");
         }
         public void DisplayBookedMeetings()
         {
@@ -27,6 +27,10 @@ namespace ConsoleApp1
 
             }
 
+        }
+        public void DisplayStatus(Student student)
+        {
+            Console.WriteLine(student.Name + "Has wrote a status" + student.Status);
         }
     }
 }

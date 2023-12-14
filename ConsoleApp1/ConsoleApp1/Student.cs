@@ -13,12 +13,11 @@ namespace ConsoleApp1
         public string Status { get; set; }
         public string Password { get; set; }
         private List<Person> _meetings;
-        public Student(int pID, string pName/*, string pStatus, string pPassword*/) : base(pName)
+        public Student(int pID, string pName) : base(pName)//, //string pPassword*/) : base(pName)
         {
             Id = pID;
             this.Id = nextID;
             nextID++;
-            //Status = pStatus;
             //Password = pPassword;
             _meetings = new List<Person>();
         }
@@ -36,6 +35,11 @@ namespace ConsoleApp1
 
             }
 
+        }
+        public void StudentStatus()
+        {
+            Console.WriteLine(Name + " Enter your status for this week");
+            Status = Console.ReadLine();
         }
 
 
